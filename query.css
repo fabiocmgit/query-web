@@ -1946,3 +1946,117 @@ body.dark .share-status.notice  { background: rgba(234,179,8,.12); color: #fbbf2
 .tour-arrow { width: 34px; height: 34px; border: 1px solid var(--c-border); font-size: 18px; }
 .tour-arrow:disabled { opacity: .35; cursor: default; }
 .tour-arrow:disabled:hover { background: var(--c-surf2); color: var(--c-text3); transform: none; }
+
+/* ── Titre de fiche (séparé du contenu par une ligne fine, jamais copié) ── */
+.card-edit-sheet {
+  flex: 1; display: flex; flex-direction: column; min-height: 0;
+  border: 1px solid var(--c-border); border-radius: var(--r);
+  background: var(--c-surf2);
+  transition: border-color .15s, box-shadow .15s, background .15s;
+}
+.card-edit-sheet:focus-within { border-color: var(--c-accent); box-shadow: 0 0 0 3px var(--c-accent-l); background: var(--c-surface); }
+.card-edit-sheet .rich-editor,
+.card-edit-sheet .rich-editor:focus { border: none; border-radius: 0 0 var(--r) var(--r); box-shadow: none; background: transparent; }
+.card-title-input {
+  width: 100%; box-sizing: border-box;
+  padding: 14px 20px 10px;
+  border: none; border-bottom: 1px solid var(--c-border);
+  border-radius: var(--r) var(--r) 0 0;
+  background: transparent; outline: none;
+  font-family: 'Geist', sans-serif; font-size: 16px; font-weight: 600;
+  color: var(--c-text);
+}
+.card-title-input::placeholder { color: var(--c-text3); font-weight: 500; }
+.card-title {
+  font-size: 14.5px; font-weight: 600; line-height: 1.4;
+  color: var(--c-text);
+  padding-bottom: 7px; margin-bottom: 8px;
+  border-bottom: 1px solid var(--c-border);
+  word-break: break-word; overflow-wrap: break-word;
+}
+.link-panel-content > .card-title { font-size: 17px; padding-bottom: 10px; margin-bottom: 12px; }
+/* Vue liste : une fiche avec titre n'affiche que son titre */
+#results.list-mode > .card.has-title .card-body { display: none; }
+#results.list-mode .card-title {
+  flex: 1; min-width: 0;
+  margin: 0; padding: 0; border: none;
+  font-size: 13px; line-height: 1.4;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+
+/* ════════════════════════════════════════════════════════
+   MOTION — animations discrètes (voir section MOTION de query.js)
+════════════════════════════════════════════════════════ */
+:root { --ease-out: cubic-bezier(.2,.8,.2,1); --ease-spring: cubic-bezier(.34,1.56,.64,1); }
+
+/* Ouverture des fenêtres : un peu plus douce, avec un léger flou qui se dissipe */
+.modal { animation: modalIn .26s var(--ease-out); }
+@keyframes modalIn {
+  from { opacity: 0; transform: translate(-50%,-48%) scale(.96); filter: blur(2px); }
+  to   { opacity: 1; transform: translate(-50%,-50%) scale(1); filter: none; }
+}
+.backdrop { animation: backdropIn .24s ease-out both; }
+
+/* Fermeture : fantôme de la fenêtre qui s'efface */
+.modal-ghost {
+  display: block !important;
+  pointer-events: none !important;
+  animation: modalOut .17s cubic-bezier(.4,0,1,1) forwards !important;
+}
+@keyframes modalOut {
+  from { opacity: 1; transform: translate(-50%,-50%) scale(1); }
+  to   { opacity: 0; transform: translate(-50%,-49%) scale(.97); }
+}
+.backdrop-ghost {
+  display: block !important;
+  pointer-events: none !important;
+  animation: backdropOut .2s ease-out forwards !important;
+}
+@keyframes backdropOut { from { opacity: 1; } to { opacity: 0; } }
+
+/* Consulter une fiche : contenu qui apparaît juste après le panneau */
+.link-panel { transition: transform .3s var(--ease-out), opacity .2s ease, visibility 0s linear .3s; }
+.link-panel.open { transition: transform .34s var(--ease-out), opacity .22s ease; }
+.link-panel.open .link-panel-content,
+.link-panel.open .link-panel-foot { animation: lpContentIn .38s var(--ease-out) .06s both; }
+@keyframes lpContentIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* Entrée des fiches : glissement + léger fondu net */
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(10px) scale(.985); }
+  to   { opacity: 1; transform: none; }
+}
+.card { animation-duration: .34s; animation-timing-function: var(--ease-out); }
+
+/* Copier : l'icône « ✓ » rebondit et une onde verte s'échappe du bouton */
+.card-btn { position: relative; }
+.card-btn.copied svg { animation: copyPop .42s var(--ease-spring); }
+.card-btn.copied::after {
+  content: ''; position: absolute; inset: -1px; border-radius: inherit;
+  border: 1.5px solid var(--c-ok); pointer-events: none;
+  animation: copyRing .55s ease-out forwards;
+}
+@keyframes copyPop { 0% { transform: scale(.4); opacity: 0; } 60% { transform: scale(1.18); opacity: 1; } 100% { transform: scale(1); } }
+@keyframes copyRing { from { transform: scale(1); opacity: .9; } to { transform: scale(1.75); opacity: 0; } }
+#linkPanelCopy.copied-pop { animation: btnPop .4s var(--ease-spring); }
+@keyframes btnPop { 0% { transform: scale(1); } 40% { transform: scale(.94); } 100% { transform: scale(1); } }
+
+/* Retour tactile au clic sur les boutons */
+.btn:active, .card-btn:active, .p-row:active { transform: scale(.96) !important; transition-duration: .06s; }
+
+/* Profils : l'élément actif change de fond en douceur */
+.p-row { transition: background .2s ease, color .2s ease, box-shadow .2s ease, transform .15s ease; }
+
+/* Toast : arrivée plus souple */
+.toast { transition: opacity .25s ease, transform .32s var(--ease-spring); }
+
+/* Changement de thème : fondu enchaîné de la page */
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .35s; animation-timing-function: ease; }
+
+/* Accessibilité : animations réduites si demandé par le système */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important; animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important; scroll-behavior: auto !important;
+  }
+}

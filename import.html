@@ -264,7 +264,10 @@
   </div>
 
   <div class="m-body">
-    <div id="newEntry" class="rich-editor rich-content" contenteditable="true" data-ph="💡 Write your new card here...&#10;• # for a tag&#10;• ! to link another card&#10;• / in the search bar to look across every profile"></div>
+    <div class="card-edit-sheet">
+      <input id="newEntryTitle" class="card-title-input" type="text" maxlength="200" autocomplete="off" spellcheck="true" placeholder="Title">
+      <div id="newEntry" class="rich-editor rich-content" contenteditable="true" data-ph="💡 Write your new card here...&#10;• # for a tag&#10;• ! to link another card&#10;• / in the search bar to look across every profile"></div>
+    </div>
   </div>
   <div class="m-foot">
     <button class="btn btn-ok" id="saveEntry">✅ Save</button>

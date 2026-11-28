@@ -1,7 +1,7 @@
 /* ════════════════════════════════════════════════════════
    i18n
 ════════════════════════════════════════════════════════ */
-const TR={en:{newCard:"New card",export:"Export",exportAll:"Export all",import:"Import",importMulti:(n,t)=>`Import ${n} profile(s) from ${t} file(s)?`,importDone:(n)=>`✅ ${n} profile(s) imported.`,importPartial:(ok,fail)=>`✅ ${ok} imported, ⚠️ ${fail} failed.`,share:"Share",settings:"Settings",newProfile:"New profile",profiles:"Profiles",searchPh:"Search... (use / for all profiles)",emptyTitle:"No cards yet",emptySub:"Click '+ New card' to get started.",noResultTitle:"No results",noResultSub:"Try different keywords.",pin:"Pin",unpin:"Unpin",edit:"Edit",view:"View",copy:"Copy",copied:"Copied!",exportPdf:"PDF",exportingPdf:"Generating…",pdfPopupBlocked:"❌ Allow pop-ups to export to PDF.",pdfPrintBtn:"🖨️ Print / Save as PDF",resultsN:n=>n===1?"1 result":`${n} results`,allCards:n=>n===1?"1 card":`${n} cards`,newCardTitle:"New card",editCardTitle:"Edit card",edPh:"💡 Write your new card here...\n• # for a tag\n• ! to link another card\n• / in the search bar to look across every profile",save:"✅ Save",modify:"✅ Modify",delete:"🗑️ Delete",cancel:"Cancel",create:"✅ Create",newProfileTitle:"New profile",profilePh:"Profile name (e.g. Work, Personal…)",welcomeTitle:"Welcome! Create your first profile",firstProfilePh:"Your profile name (e.g. Personal, Work…)",settingsTitle:"Settings",general:"General",statistics:"Statistics",language:"Language",totalCards:"Total cards",errEmpty:"Please enter some content.",errProfileEmpty:"Please enter a profile name.",errDuplicate:n=>`"${n}" already exists.`,errLast:"Can't delete the only profile.",confirmCard:"Delete this card?",confirmCardTitle:"Delete card",confirmProfile:n=>`Delete "${n}" and all its cards?`,confirmImport:(c,i,p)=>`Replace ${c} entries in "${p}" with ${i} from file?`,errImport:"Import failed.",shareTitle:"Share via device",sendInstr:'Click "Generate code" to get a connection code. Keep this window open until the transfer is complete.',genCode:"🔑 Generate code",waitMsg:"⏳ Waiting for connection…",sendOk:"✅ Profile sent!",recvInstr:"Enter the code shown on the other device. ⚠️ May not work on corporate or heavily restricted networks.",connectBtn:"🔗 Connect",connecting:"⏳ Connecting…",p2pSendErr:"❌ Connection error. Try again.",p2pShort:"Code must be at least 4 characters.",p2pTimeout:"Timed out — check the code and retry.",p2pDataErr:"Error processing received profile.",p2pFail:"Connection failed. Is the code correct?",p2pNotFound:"Device not found. Make sure it's waiting.",p2pRecvOk:n=>`✅ Profile "${n}" imported!`,defaultProfile:"Imported profile",errQuota:"Storage full — delete some cards or profiles.",qrHint:"Or scan with a phone camera to open Query and import this profile",pwaNoticeTxt:"You're in the browser, not in the Query app on your home screen. Open the installed Query app, go to Share → Receive, and enter this code there so the profile ends up in the app:",pwaImportAnyway:"Import here in the browser instead",modeSend:"Send",modeRecv:"Receive",theme:"Theme",editMode:"Edit",editModeExit:"Done",listMode:"List",gridMode:"Grid",resetSize:"Reset size & position",resetAllSizes:"Reset all sizes",cardColor:"Color",dragHandle:"Drag to position freely",coverAdd:"Banner",coverChange:"Change",confirmRemoveCover:"Remove this banner image?",coverReposition:"Reposition",coverRepositionHint:"Drag to reposition",coverSavePos:"Save position",exportSection:"Export",exportFolder:"Save location",chooseFolder:"Choose folder…",changeFolder:"Change…",exportFolderHint:"Exported JSON files are saved straight to this folder instead of your browser's downloads.",exportFolderUnsupported:"This doesn't work on Firefox — your browser doesn't support choosing a folder, so files will be downloaded normally.",exportFolderReset:"Reset",exportFolderDenied:"Permission denied — files will be downloaded normally.",exportSavedTo:(f,d)=>`✅ ${f} saved to "${d}"`,exportDownloaded:(f)=>`⬇️ ${f} downloaded`,exportAllSavedTo:(n,d)=>`✅ ${n} file(s) saved to "${d}"`,exportAllDownloaded:(n)=>`⬇️ ${n} file(s) downloaded`,helpSection:"Help",guidedTour:"Guided tour",startTour:"Start",guidedTourHint:"Take a quick tour of the app's features — you can restart it anytime.",profilesSection:"Profiles",profilesHint:"Click the emoji to open the picker. Press Enter or click away to save the name.",changeEmoji:"Change emoji",currentProfile:"current",mentionHint:"Type to search a card to link…",mentionNoCards:"No other card to link to yet",mentionUntitled:"(empty card)",mentionDeleted:"Deleted card",mentionDeletedTitle:"This card no longer exists",liveTab:"Live sync",liveInstr:"Unlike Send/Receive (one-time copy), live sync keeps this profile continuously synchronized: anyone with the invite link can create, edit and delete cards, and every change appears for everyone. Data travels only between devices, end-to-end encrypted — no cloud, no account.",liveCreate:"📡 Start sharing",liveJoinInstr:"Join a shared profile with its invite code (to share one of YOUR profiles, use the 📡 icon on its row in the sidebar):",liveJoin:"🔗 Join",liveStatus:n=>n===0?"⏳ Waiting for participants… keep this tab open.":`🟢 Connected — ${n} other device(s)`,liveOffline:"🔴 Sharing unavailable (already open in another tab?)",liveErrCode:"Invalid code — expected format: ABC123-XYZ456.",liveJoined:n=>`✅ Joined shared profile "${n}"!`,liveHostHint:"Changes sync between devices that are online at the same time. When someone reconnects, everything reconciles automatically.",liveCurrent:"This profile is shared",liveBadge:n=>`SHARED · ${n}`,liveInviteLbl:"Invite code — share it privately with your collaborators:",liveNoCrypto:"Sharing needs a secure context (HTTPS).",liveResume:"📡 Resume sharing (same code)",liveStop:"⏹ Stop sharing",livePseudoAsk:"Choose your nickname (visible to the other participants):",livePseudoSet:n=>`✅ Nickname saved: ${n}`,livePseudoTitle:"Your nickname",livePseudoOk:"Join",liveRowTip:"Share this profile live",liveStopConfirm:"Stop sharing this profile? Your local copy stays, but changes will no longer sync. Restarting later will generate a new invite code.",liveStopped:"Sharing stopped.",liveCopyLink:"🔗 Copy invite link",liveLinkCopied:"✅ Invite link copied!",livePseudoLbl:"Nickname:",liveYou:"you",tourWelcomeTitle:"Welcome to Query",tourWelcomeDesc:"A quick tour of everything you can do — takes less than a minute. Restart it anytime from Settings → Help.",tourCreateTitle:"Create & format a card",tourCreateDesc:'Click "+ New card" to create one. Format it with the toolbar: bold, lists, links, colors, images…',tourOrganizeTitle:"Pin, color, organize",tourOrganizeDesc:"Pin important cards to keep them at the top, give them a color to spot them at a glance, and use the eye icon to preview a card without editing it.",tourCanvasTitle:"List or canvas layout",tourCanvasDesc:"Switch to canvas mode (Edit) to freely resize and drag cards anywhere on the board — great for moodboards and visual layouts.",tourSearchTitle:"Search everything",tourSearchDesc:"Type a word to filter cards in the current profile. Add / before your search to look across all profiles at once.",tourProfilesTitle:"Multiple profiles",tourProfilesDesc:"Create as many profiles as you like (Work, Personal, Projects…), switch between them from the sidebar, and reorder them by drag-and-drop.",tourLiveTitle:"Live collaboration",tourLiveDesc:"Share a profile live with others: everyone can create, edit and delete cards in real time, end-to-end encrypted — no server, no account.",tourExportTitle:"Export, import, back up",tourExportDesc:"Export saves the current profile as JSON, Export all saves everything. Tip: pick a folder in Settings → Export so files save there automatically.",tourShareTitle:"Send to another device",tourShareDesc:"The Share button generates a one-time code to transfer a whole profile peer-to-peer between two devices — no server, no account needed.",tourStartTitle:"You're all set!",tourStartDesc:"Everything is stored locally on your device — your data belongs to you. Go ahead and create your first card!",tourNext:"Next",tourSkip:"Skip",tourFinish:"Let's go!"},fr:{newCard:"Nouvelle fiche",export:"Exporter",exportAll:"Tout exporter",import:"Importer",importMulti:(n,t)=>`Importer ${n} profil(s) depuis ${t} fichier(s) ?`,importDone:(n)=>`✅ ${n} profil(s) importé(s).`,importPartial:(ok,fail)=>`✅ ${ok} importé(s), ⚠️ ${fail} échec(s).`,share:"Partager",settings:"Paramètres",newProfile:"Nouveau profil",profiles:"Profils",searchPh:"Rechercher… (« / » pour tous les profils)",emptyTitle:"Aucune fiche",emptySub:"Cliquez sur '+ Nouvelle fiche' pour commencer.",noResultTitle:"Aucun résultat",noResultSub:"Essayez d'autres mots-clés.",pin:"Épingler",unpin:"Désépingler",edit:"Modifier",view:"Consulter",copy:"Copier",copied:"Copié !",exportPdf:"PDF",exportingPdf:"Génération…",pdfPopupBlocked:"❌ Autorise les fenêtres pop-up pour exporter en PDF.",pdfPrintBtn:"🖨️ Imprimer / Enregistrer en PDF",resultsN:n=>n===1?"1 résultat":`${n} résultats`,allCards:n=>n===1?"1 fiche":`${n} fiches`,newCardTitle:"Nouvelle fiche",editCardTitle:"Modifier la fiche",edPh:"💡 Écrivez votre nouvelle fiche ici…\n• # pour créer un tag\n• ! pour lier une autre fiche\n• / dans la recherche pour chercher dans tous les profils",save:"✅ Sauvegarder",modify:"✅ Modifier",delete:"🗑️ Supprimer",cancel:"Annuler",create:"✅ Créer",newProfileTitle:"Nouveau profil",profilePh:"Nom du profil (ex : Travail, Personnel…)",welcomeTitle:"Bienvenue ! Créez votre premier profil",firstProfilePh:"Nom de votre profil (ex : Personnel, Travail…)",settingsTitle:"Paramètres",general:"Général",statistics:"Statistiques",language:"Langue",totalCards:"Total fiches",errEmpty:"Veuillez entrer du contenu.",errProfileEmpty:"Veuillez entrer un nom de profil.",errDuplicate:n=>`« ${n} » existe déjà.`,errLast:"Impossible de supprimer le seul profil.",confirmCard:"Supprimer cette fiche ?",confirmCardTitle:"Supprimer la fiche",confirmProfile:n=>`Supprimer « ${n} » et toutes ses fiches ?`,confirmImport:(c,i,p)=>`Remplacer ${c} entrées dans « ${p} » par ${i} du fichier ?`,errImport:"Erreur d'importation.",shareTitle:"Partager via appareil",sendInstr:"Cliquez sur « Générer un code » pour obtenir un code de connexion. Gardez cette fenêtre ouverte jusqu'à la fin du transfert.",genCode:"🔑 Générer un code",waitMsg:"⏳ En attente de connexion…",sendOk:"✅ Profil envoyé !",recvInstr:"Entrez le code affiché sur l'autre appareil. ⚠️ Peut ne pas fonctionner sur les réseaux d'entreprise ou très sécurisés.",connectBtn:"🔗 Connecter",connecting:"⏳ Connexion…",p2pSendErr:"❌ Erreur de connexion.",p2pShort:"Le code doit comporter au moins 4 caractères.",p2pTimeout:"Délai dépassé — vérifiez le code.",p2pDataErr:"Erreur lors du traitement du profil.",p2pFail:"Connexion échouée. Le code est-il correct ?",p2pNotFound:"Appareil introuvable.",p2pRecvOk:n=>`✅ Profil « ${n} » importé !`,defaultProfile:"Profil importé",errQuota:"Stockage plein — supprimez des fiches ou des profils.",qrHint:"Ou scannez ce code avec l'appareil photo d'un téléphone pour ouvrir Query et importer ce profil",pwaNoticeTxt:"Tu es dans le navigateur, pas dans l'app Query de ton écran d'accueil. Ouvre l'app Query installée, va dans Partager → Recevoir, et entre ce code là-bas pour que le profil arrive dans l'app :",pwaImportAnyway:"Importer ici dans le navigateur quand même",modeSend:"Envoyer",modeRecv:"Recevoir",theme:"Thème",editMode:"Éditer",editModeExit:"Terminer",listMode:"Liste",gridMode:"Grille",resetSize:"Réinitialiser taille/position",resetAllSizes:"Réinitialiser toutes les tailles",cardColor:"Couleur",dragHandle:"Déplacer librement",coverAdd:"Bannière",coverChange:"Changer",confirmRemoveCover:"Supprimer cette image de bannière ?",coverReposition:"Repositionner",coverRepositionHint:"Glissez pour repositionner",coverSavePos:"Enregistrer la position",exportSection:"Exportation",exportFolder:"Emplacement d'enregistrement",chooseFolder:"Choisir un dossier…",changeFolder:"Changer…",exportFolderHint:"Les fichiers JSON exportés sont enregistrés directement dans ce dossier au lieu des téléchargements du navigateur.",exportFolderUnsupported:"Ne fonctionne pas sur Firefox — votre navigateur ne permet pas de choisir un dossier, les fichiers seront téléchargés normalement.",exportFolderReset:"Réinitialiser",exportFolderDenied:"Permission refusée — les fichiers seront téléchargés normalement.",exportSavedTo:(f,d)=>`✅ ${f} enregistré dans « ${d} »`,exportDownloaded:(f)=>`⬇️ ${f} téléchargé`,exportAllSavedTo:(n,d)=>`✅ ${n} fichier(s) enregistré(s) dans « ${d} »`,exportAllDownloaded:(n)=>`⬇️ ${n} fichier(s) téléchargé(s)`,helpSection:"Aide",guidedTour:"Visite guidée",startTour:"Lancer",guidedTourHint:"Fais un tour rapide des fonctionnalités de l'app — tu peux le relancer à tout moment.",profilesSection:"Profils",profilesHint:"Cliquez sur l'émoji pour ouvrir le sélecteur. Appuyez sur Entrée ou cliquez ailleurs pour enregistrer le nom.",changeEmoji:"Changer l'émoji",currentProfile:"actif",mentionHint:"Tapez pour rechercher une fiche à lier…",mentionNoCards:"Pas encore d'autre fiche à lier",mentionUntitled:"(fiche vide)",mentionDeleted:"Fiche supprimée",mentionDeletedTitle:"Cette fiche n'existe plus",liveTab:"Collaborer",liveInstr:"Contrairement à Envoyer/Recevoir (copie ponctuelle), la collaboration garde ce profil synchronisé en continu : toute personne ayant le lien d'invitation peut créer, modifier et supprimer des fiches, et chaque changement apparaît chez tout le monde. Les données circulent uniquement entre les appareils, chiffrées de bout en bout — pas de cloud, pas de compte.",liveCreate:"📡 Démarrer le partage",liveJoinInstr:"Rejoignez un profil partagé avec son code d'invitation (pour partager un de VOS profils, utilisez l'icône 📡 sur sa ligne dans la barre latérale) :",liveJoin:"🔗 Rejoindre",liveStatus:n=>n===0?"⏳ En attente de participants… gardez cet onglet ouvert.":`🟢 Connecté — ${n} autre(s) appareil(s)`,liveOffline:"🔴 Partage indisponible (déjà ouvert dans un autre onglet ?)",liveErrCode:"Code invalide — format attendu : ABC123-XYZ456.",liveJoined:n=>`✅ Profil partagé « ${n} » rejoint !`,liveHostHint:"Les modifications se synchronisent entre les appareils en ligne au même moment. À la reconnexion, tout se réconcilie automatiquement.",liveCurrent:"Ce profil est partagé",liveBadge:n=>`PARTAGÉ · ${n}`,liveInviteLbl:"Code d'invitation — partagez-le en privé avec vos collaborateurs :",liveNoCrypto:"Le partage nécessite un contexte sécurisé (HTTPS).",liveResume:"📡 Reprendre le partage (même code)",liveStop:"⏹ Arrêter le partage",livePseudoAsk:"Choisissez votre pseudo (visible par les autres participants) :",livePseudoSet:n=>`✅ Pseudo enregistré : ${n}`,livePseudoTitle:"Votre pseudo",livePseudoOk:"Rejoindre",liveRowTip:"Partager ce profil en direct",liveStopConfirm:"Arrêter le partage de ce profil ? Votre copie locale est conservée, mais les modifications ne seront plus synchronisées. Relancer plus tard générera un nouveau code d'invitation.",liveStopped:"Partage arrêté.",liveCopyLink:"🔗 Copier le lien d'invitation",liveLinkCopied:"✅ Lien d'invitation copié !",livePseudoLbl:"Pseudo :",liveYou:"vous",tourWelcomeTitle:"Bienvenue dans Query",tourWelcomeDesc:"Un rapide tour de toutes les fonctionnalités — ça prend moins d'une minute. Relance-le à tout moment depuis Paramètres → Aide.",tourCreateTitle:"Créer et mettre en forme une fiche",tourCreateDesc:'Clique sur « + Nouvelle fiche » pour en créer une. Mets-la en forme avec la barre d\'outils : gras, listes, liens, couleurs, images…',tourOrganizeTitle:"Épingler, colorer, organiser",tourOrganizeDesc:"Épingle les fiches importantes pour les garder en haut, donne-leur une couleur pour les repérer d'un coup d'œil, et utilise l'icône œil pour consulter une fiche sans la modifier.",tourCanvasTitle:"Vue liste ou canevas",tourCanvasDesc:"Passe en mode canevas (Éditer) pour redimensionner et déplacer librement tes fiches sur le tableau — parfait pour les tableaux visuels.",tourSearchTitle:"Rechercher partout",tourSearchDesc:"Tape un mot pour filtrer les fiches du profil actuel. Ajoute / avant ta recherche pour chercher dans tous les profils à la fois.",tourProfilesTitle:"Plusieurs profils",tourProfilesDesc:"Crée autant de profils que tu veux (Travail, Personnel, Projets…), passe de l'un à l'autre depuis la barre latérale, et réorganise-les par glisser-déposer.",tourLiveTitle:"Collaboration en direct",tourLiveDesc:"Partage un profil en direct avec d'autres personnes : tout le monde peut créer, modifier et supprimer des fiches en temps réel, chiffré de bout en bout — pas de serveur, pas de compte.",tourExportTitle:"Exporter, importer, sauvegarder",tourExportDesc:"Exporter enregistre le profil actuel en JSON, Tout exporter sauvegarde tout. Astuce : choisis un dossier dans Paramètres → Exportation pour un enregistrement automatique.",tourShareTitle:"Envoyer vers un autre appareil",tourShareDesc:"Le bouton Partager génère un code à usage unique pour transférer un profil entier d'appareil à appareil — pas de serveur, pas de compte.",tourStartTitle:"C'est parti !",tourStartDesc:"Tout est stocké localement sur ton appareil — tes données t'appartiennent. Crée ta première fiche !",tourNext:"Suivant",tourSkip:"Passer",tourFinish:"C'est parti !"}};
+const TR={en:{newCard:"New card",export:"Export",exportAll:"Export all",import:"Import",importMulti:(n,t)=>`Import ${n} profile(s) from ${t} file(s)?`,importDone:(n)=>`✅ ${n} profile(s) imported.`,importPartial:(ok,fail)=>`✅ ${ok} imported, ⚠️ ${fail} failed.`,share:"Share",settings:"Settings",newProfile:"New profile",profiles:"Profiles",searchPh:"Search... (use / for all profiles)",emptyTitle:"No cards yet",emptySub:"Click '+ New card' to get started.",noResultTitle:"No results",noResultSub:"Try different keywords.",pin:"Pin",unpin:"Unpin",edit:"Edit",view:"View",copy:"Copy",copied:"Copied!",exportPdf:"PDF",exportingPdf:"Generating…",pdfPopupBlocked:"❌ Allow pop-ups to export to PDF.",pdfPrintBtn:"🖨️ Print / Save as PDF",resultsN:n=>n===1?"1 result":`${n} results`,allCards:n=>n===1?"1 card":`${n} cards`,newCardTitle:"New card",editCardTitle:"Edit card",titlePh:"Title",edPh:"💡 Write your new card here...\n• # for a tag\n• ! to link another card\n• / in the search bar to look across every profile",save:"✅ Save",modify:"✅ Modify",delete:"🗑️ Delete",cancel:"Cancel",create:"✅ Create",newProfileTitle:"New profile",profilePh:"Profile name (e.g. Work, Personal…)",welcomeTitle:"Welcome! Create your first profile",firstProfilePh:"Your profile name (e.g. Personal, Work…)",settingsTitle:"Settings",general:"General",statistics:"Statistics",language:"Language",totalCards:"Total cards",errEmpty:"Please enter some content.",errProfileEmpty:"Please enter a profile name.",errDuplicate:n=>`"${n}" already exists.`,errLast:"Can't delete the only profile.",confirmCard:"Delete this card?",confirmCardTitle:"Delete card",confirmProfile:n=>`Delete "${n}" and all its cards?`,confirmImport:(c,i,p)=>`Replace ${c} entries in "${p}" with ${i} from file?`,errImport:"Import failed.",shareTitle:"Share via device",sendInstr:'Click "Generate code" to get a connection code. Keep this window open until the transfer is complete.',genCode:"🔑 Generate code",waitMsg:"⏳ Waiting for connection…",sendOk:"✅ Profile sent!",recvInstr:"Enter the code shown on the other device. ⚠️ May not work on corporate or heavily restricted networks.",connectBtn:"🔗 Connect",connecting:"⏳ Connecting…",p2pSendErr:"❌ Connection error. Try again.",p2pShort:"Code must be at least 4 characters.",p2pTimeout:"Timed out — check the code and retry.",p2pDataErr:"Error processing received profile.",p2pFail:"Connection failed. Is the code correct?",p2pNotFound:"Device not found. Make sure it's waiting.",p2pRecvOk:n=>`✅ Profile "${n}" imported!`,defaultProfile:"Imported profile",errQuota:"Storage full — delete some cards or profiles.",qrHint:"Or scan with a phone camera to open Query and import this profile",pwaNoticeTxt:"You're in the browser, not in the Query app on your home screen. Open the installed Query app, go to Share → Receive, and enter this code there so the profile ends up in the app:",pwaImportAnyway:"Import here in the browser instead",modeSend:"Send",modeRecv:"Receive",theme:"Theme",editMode:"Edit",editModeExit:"Done",listMode:"List",gridMode:"Grid",resetSize:"Reset size & position",resetAllSizes:"Reset all sizes",cardColor:"Color",dragHandle:"Drag to position freely",coverAdd:"Banner",coverChange:"Change",confirmRemoveCover:"Remove this banner image?",coverReposition:"Reposition",coverRepositionHint:"Drag to reposition",coverSavePos:"Save position",exportSection:"Export",exportFolder:"Save location",chooseFolder:"Choose folder…",changeFolder:"Change…",exportFolderHint:"Exported JSON files are saved straight to this folder instead of your browser's downloads.",exportFolderUnsupported:"This doesn't work on Firefox — your browser doesn't support choosing a folder, so files will be downloaded normally.",exportFolderReset:"Reset",exportFolderDenied:"Permission denied — files will be downloaded normally.",exportSavedTo:(f,d)=>`✅ ${f} saved to "${d}"`,exportDownloaded:(f)=>`⬇️ ${f} downloaded`,exportAllSavedTo:(n,d)=>`✅ ${n} file(s) saved to "${d}"`,exportAllDownloaded:(n)=>`⬇️ ${n} file(s) downloaded`,helpSection:"Help",guidedTour:"Guided tour",startTour:"Start",guidedTourHint:"Take a quick tour of the app's features — you can restart it anytime.",profilesSection:"Profiles",profilesHint:"Click the emoji to open the picker. Press Enter or click away to save the name.",changeEmoji:"Change emoji",currentProfile:"current",mentionHint:"Type to search a card to link…",mentionNoCards:"No other card to link to yet",mentionUntitled:"(empty card)",mentionDeleted:"Deleted card",mentionDeletedTitle:"This card no longer exists",liveTab:"Live sync",liveInstr:"Unlike Send/Receive (one-time copy), live sync keeps this profile continuously synchronized: anyone with the invite link can create, edit and delete cards, and every change appears for everyone. Data travels only between devices, end-to-end encrypted — no cloud, no account.",liveCreate:"📡 Start sharing",liveJoinInstr:"Join a shared profile with its invite code (to share one of YOUR profiles, use the 📡 icon on its row in the sidebar):",liveJoin:"🔗 Join",liveStatus:n=>n===0?"⏳ Waiting for participants… keep this tab open.":`🟢 Connected — ${n} other device(s)`,liveOffline:"🔴 Sharing unavailable (already open in another tab?)",liveErrCode:"Invalid code — expected format: ABC123-XYZ456.",liveJoined:n=>`✅ Joined shared profile "${n}"!`,liveHostHint:"Changes sync between devices that are online at the same time. When someone reconnects, everything reconciles automatically.",liveCurrent:"This profile is shared",liveBadge:n=>`SHARED · ${n}`,liveInviteLbl:"Invite code — share it privately with your collaborators:",liveNoCrypto:"Sharing needs a secure context (HTTPS).",liveResume:"📡 Resume sharing (same code)",liveStop:"⏹ Stop sharing",livePseudoAsk:"Choose your nickname (visible to the other participants):",livePseudoSet:n=>`✅ Nickname saved: ${n}`,livePseudoTitle:"Your nickname",livePseudoOk:"Join",liveRowTip:"Share this profile live",liveStopConfirm:"Stop sharing this profile? Your local copy stays, but changes will no longer sync. Restarting later will generate a new invite code.",liveStopped:"Sharing stopped.",liveCopyLink:"🔗 Copy invite link",liveLinkCopied:"✅ Invite link copied!",livePseudoLbl:"Nickname:",liveYou:"you",tourWelcomeTitle:"Welcome to Query",tourWelcomeDesc:"A quick tour of everything you can do — takes less than a minute. Restart it anytime from Settings → Help.",tourCreateTitle:"Create & format a card",tourCreateDesc:'Click "+ New card" to create one. Format it with the toolbar: bold, lists, links, colors, images…',tourOrganizeTitle:"Pin, color, organize",tourOrganizeDesc:"Pin important cards to keep them at the top, give them a color to spot them at a glance, and use the eye icon to preview a card without editing it.",tourCanvasTitle:"List or canvas layout",tourCanvasDesc:"Switch to canvas mode (Edit) to freely resize and drag cards anywhere on the board — great for moodboards and visual layouts.",tourSearchTitle:"Search everything",tourSearchDesc:"Type a word to filter cards in the current profile. Add / before your search to look across all profiles at once.",tourProfilesTitle:"Multiple profiles",tourProfilesDesc:"Create as many profiles as you like (Work, Personal, Projects…), switch between them from the sidebar, and reorder them by drag-and-drop.",tourLiveTitle:"Live collaboration",tourLiveDesc:"Share a profile live with others: everyone can create, edit and delete cards in real time, end-to-end encrypted — no server, no account.",tourExportTitle:"Export, import, back up",tourExportDesc:"Export saves the current profile as JSON, Export all saves everything. Tip: pick a folder in Settings → Export so files save there automatically.",tourShareTitle:"Send to another device",tourShareDesc:"The Share button generates a one-time code to transfer a whole profile peer-to-peer between two devices — no server, no account needed.",tourStartTitle:"You're all set!",tourStartDesc:"Everything is stored locally on your device — your data belongs to you. Go ahead and create your first card!",tourNext:"Next",tourSkip:"Skip",tourFinish:"Let's go!"},fr:{newCard:"Nouvelle fiche",export:"Exporter",exportAll:"Tout exporter",import:"Importer",importMulti:(n,t)=>`Importer ${n} profil(s) depuis ${t} fichier(s) ?`,importDone:(n)=>`✅ ${n} profil(s) importé(s).`,importPartial:(ok,fail)=>`✅ ${ok} importé(s), ⚠️ ${fail} échec(s).`,share:"Partager",settings:"Paramètres",newProfile:"Nouveau profil",profiles:"Profils",searchPh:"Rechercher… (« / » pour tous les profils)",emptyTitle:"Aucune fiche",emptySub:"Cliquez sur '+ Nouvelle fiche' pour commencer.",noResultTitle:"Aucun résultat",noResultSub:"Essayez d'autres mots-clés.",pin:"Épingler",unpin:"Désépingler",edit:"Modifier",view:"Consulter",copy:"Copier",copied:"Copié !",exportPdf:"PDF",exportingPdf:"Génération…",pdfPopupBlocked:"❌ Autorise les fenêtres pop-up pour exporter en PDF.",pdfPrintBtn:"🖨️ Imprimer / Enregistrer en PDF",resultsN:n=>n===1?"1 résultat":`${n} résultats`,allCards:n=>n===1?"1 fiche":`${n} fiches`,newCardTitle:"Nouvelle fiche",editCardTitle:"Modifier la fiche",titlePh:"Titre",edPh:"💡 Écrivez votre nouvelle fiche ici…\n• # pour créer un tag\n• ! pour lier une autre fiche\n• / dans la recherche pour chercher dans tous les profils",save:"✅ Sauvegarder",modify:"✅ Modifier",delete:"🗑️ Supprimer",cancel:"Annuler",create:"✅ Créer",newProfileTitle:"Nouveau profil",profilePh:"Nom du profil (ex : Travail, Personnel…)",welcomeTitle:"Bienvenue ! Créez votre premier profil",firstProfilePh:"Nom de votre profil (ex : Personnel, Travail…)",settingsTitle:"Paramètres",general:"Général",statistics:"Statistiques",language:"Langue",totalCards:"Total fiches",errEmpty:"Veuillez entrer du contenu.",errProfileEmpty:"Veuillez entrer un nom de profil.",errDuplicate:n=>`« ${n} » existe déjà.`,errLast:"Impossible de supprimer le seul profil.",confirmCard:"Supprimer cette fiche ?",confirmCardTitle:"Supprimer la fiche",confirmProfile:n=>`Supprimer « ${n} » et toutes ses fiches ?`,confirmImport:(c,i,p)=>`Remplacer ${c} entrées dans « ${p} » par ${i} du fichier ?`,errImport:"Erreur d'importation.",shareTitle:"Partager via appareil",sendInstr:"Cliquez sur « Générer un code » pour obtenir un code de connexion. Gardez cette fenêtre ouverte jusqu'à la fin du transfert.",genCode:"🔑 Générer un code",waitMsg:"⏳ En attente de connexion…",sendOk:"✅ Profil envoyé !",recvInstr:"Entrez le code affiché sur l'autre appareil. ⚠️ Peut ne pas fonctionner sur les réseaux d'entreprise ou très sécurisés.",connectBtn:"🔗 Connecter",connecting:"⏳ Connexion…",p2pSendErr:"❌ Erreur de connexion.",p2pShort:"Le code doit comporter au moins 4 caractères.",p2pTimeout:"Délai dépassé — vérifiez le code.",p2pDataErr:"Erreur lors du traitement du profil.",p2pFail:"Connexion échouée. Le code est-il correct ?",p2pNotFound:"Appareil introuvable.",p2pRecvOk:n=>`✅ Profil « ${n} » importé !`,defaultProfile:"Profil importé",errQuota:"Stockage plein — supprimez des fiches ou des profils.",qrHint:"Ou scannez ce code avec l'appareil photo d'un téléphone pour ouvrir Query et importer ce profil",pwaNoticeTxt:"Tu es dans le navigateur, pas dans l'app Query de ton écran d'accueil. Ouvre l'app Query installée, va dans Partager → Recevoir, et entre ce code là-bas pour que le profil arrive dans l'app :",pwaImportAnyway:"Importer ici dans le navigateur quand même",modeSend:"Envoyer",modeRecv:"Recevoir",theme:"Thème",editMode:"Éditer",editModeExit:"Terminer",listMode:"Liste",gridMode:"Grille",resetSize:"Réinitialiser taille/position",resetAllSizes:"Réinitialiser toutes les tailles",cardColor:"Couleur",dragHandle:"Déplacer librement",coverAdd:"Bannière",coverChange:"Changer",confirmRemoveCover:"Supprimer cette image de bannière ?",coverReposition:"Repositionner",coverRepositionHint:"Glissez pour repositionner",coverSavePos:"Enregistrer la position",exportSection:"Exportation",exportFolder:"Emplacement d'enregistrement",chooseFolder:"Choisir un dossier…",changeFolder:"Changer…",exportFolderHint:"Les fichiers JSON exportés sont enregistrés directement dans ce dossier au lieu des téléchargements du navigateur.",exportFolderUnsupported:"Ne fonctionne pas sur Firefox — votre navigateur ne permet pas de choisir un dossier, les fichiers seront téléchargés normalement.",exportFolderReset:"Réinitialiser",exportFolderDenied:"Permission refusée — les fichiers seront téléchargés normalement.",exportSavedTo:(f,d)=>`✅ ${f} enregistré dans « ${d} »`,exportDownloaded:(f)=>`⬇️ ${f} téléchargé`,exportAllSavedTo:(n,d)=>`✅ ${n} fichier(s) enregistré(s) dans « ${d} »`,exportAllDownloaded:(n)=>`⬇️ ${n} fichier(s) téléchargé(s)`,helpSection:"Aide",guidedTour:"Visite guidée",startTour:"Lancer",guidedTourHint:"Fais un tour rapide des fonctionnalités de l'app — tu peux le relancer à tout moment.",profilesSection:"Profils",profilesHint:"Cliquez sur l'émoji pour ouvrir le sélecteur. Appuyez sur Entrée ou cliquez ailleurs pour enregistrer le nom.",changeEmoji:"Changer l'émoji",currentProfile:"actif",mentionHint:"Tapez pour rechercher une fiche à lier…",mentionNoCards:"Pas encore d'autre fiche à lier",mentionUntitled:"(fiche vide)",mentionDeleted:"Fiche supprimée",mentionDeletedTitle:"Cette fiche n'existe plus",liveTab:"Collaborer",liveInstr:"Contrairement à Envoyer/Recevoir (copie ponctuelle), la collaboration garde ce profil synchronisé en continu : toute personne ayant le lien d'invitation peut créer, modifier et supprimer des fiches, et chaque changement apparaît chez tout le monde. Les données circulent uniquement entre les appareils, chiffrées de bout en bout — pas de cloud, pas de compte.",liveCreate:"📡 Démarrer le partage",liveJoinInstr:"Rejoignez un profil partagé avec son code d'invitation (pour partager un de VOS profils, utilisez l'icône 📡 sur sa ligne dans la barre latérale) :",liveJoin:"🔗 Rejoindre",liveStatus:n=>n===0?"⏳ En attente de participants… gardez cet onglet ouvert.":`🟢 Connecté — ${n} autre(s) appareil(s)`,liveOffline:"🔴 Partage indisponible (déjà ouvert dans un autre onglet ?)",liveErrCode:"Code invalide — format attendu : ABC123-XYZ456.",liveJoined:n=>`✅ Profil partagé « ${n} » rejoint !`,liveHostHint:"Les modifications se synchronisent entre les appareils en ligne au même moment. À la reconnexion, tout se réconcilie automatiquement.",liveCurrent:"Ce profil est partagé",liveBadge:n=>`PARTAGÉ · ${n}`,liveInviteLbl:"Code d'invitation — partagez-le en privé avec vos collaborateurs :",liveNoCrypto:"Le partage nécessite un contexte sécurisé (HTTPS).",liveResume:"📡 Reprendre le partage (même code)",liveStop:"⏹ Arrêter le partage",livePseudoAsk:"Choisissez votre pseudo (visible par les autres participants) :",livePseudoSet:n=>`✅ Pseudo enregistré : ${n}`,livePseudoTitle:"Votre pseudo",livePseudoOk:"Rejoindre",liveRowTip:"Partager ce profil en direct",liveStopConfirm:"Arrêter le partage de ce profil ? Votre copie locale est conservée, mais les modifications ne seront plus synchronisées. Relancer plus tard générera un nouveau code d'invitation.",liveStopped:"Partage arrêté.",liveCopyLink:"🔗 Copier le lien d'invitation",liveLinkCopied:"✅ Lien d'invitation copié !",livePseudoLbl:"Pseudo :",liveYou:"vous",tourWelcomeTitle:"Bienvenue dans Query",tourWelcomeDesc:"Un rapide tour de toutes les fonctionnalités — ça prend moins d'une minute. Relance-le à tout moment depuis Paramètres → Aide.",tourCreateTitle:"Créer et mettre en forme une fiche",tourCreateDesc:'Clique sur « + Nouvelle fiche » pour en créer une. Mets-la en forme avec la barre d\'outils : gras, listes, liens, couleurs, images…',tourOrganizeTitle:"Épingler, colorer, organiser",tourOrganizeDesc:"Épingle les fiches importantes pour les garder en haut, donne-leur une couleur pour les repérer d'un coup d'œil, et utilise l'icône œil pour consulter une fiche sans la modifier.",tourCanvasTitle:"Vue liste ou canevas",tourCanvasDesc:"Passe en mode canevas (Éditer) pour redimensionner et déplacer librement tes fiches sur le tableau — parfait pour les tableaux visuels.",tourSearchTitle:"Rechercher partout",tourSearchDesc:"Tape un mot pour filtrer les fiches du profil actuel. Ajoute / avant ta recherche pour chercher dans tous les profils à la fois.",tourProfilesTitle:"Plusieurs profils",tourProfilesDesc:"Crée autant de profils que tu veux (Travail, Personnel, Projets…), passe de l'un à l'autre depuis la barre latérale, et réorganise-les par glisser-déposer.",tourLiveTitle:"Collaboration en direct",tourLiveDesc:"Partage un profil en direct avec d'autres personnes : tout le monde peut créer, modifier et supprimer des fiches en temps réel, chiffré de bout en bout — pas de serveur, pas de compte.",tourExportTitle:"Exporter, importer, sauvegarder",tourExportDesc:"Exporter enregistre le profil actuel en JSON, Tout exporter sauvegarde tout. Astuce : choisis un dossier dans Paramètres → Exportation pour un enregistrement automatique.",tourShareTitle:"Envoyer vers un autre appareil",tourShareDesc:"Le bouton Partager génère un code à usage unique pour transférer un profil entier d'appareil à appareil — pas de serveur, pas de compte.",tourStartTitle:"C'est parti !",tourStartDesc:"Tout est stocké localement sur ton appareil — tes données t'appartiennent. Crée ta première fiche !",tourNext:"Suivant",tourSkip:"Passer",tourFinish:"C'est parti !"}};
 let lang='en';
 const t=(k,...a)=>{const v=TR[lang]?.[k]??TR.en[k];return typeof v==='function'?v(...a):v??k;};
 
@@ -381,7 +381,11 @@ function applyTheme(m){
     document.body.style.setProperty('--cx-card','rgba(255,255,255,0.08)');
   }
 }
-const setTheme=m=>{themeMode=m;applyTheme(m);persist();};
+const setTheme=m=>{
+  const go=()=>{themeMode=m;applyTheme(m);persist();};
+  // Fondu enchaîné de toute la page au changement de thème (navigateurs compatibles)
+  if(m!==themeMode&&document.startViewTransition&&!motionReduced())document.startViewTransition(go);else go();
+};
 
 /* ════════════════════════════════════════════════════════
    PERSIST
@@ -491,8 +495,20 @@ function findEntryById(pid,id){
   const idx=list.findIndex(e=>e&&e.id===id);
   return idx<0?null:{entry:list[idx],idx};
 }
+// Titre facultatif d'une fiche : texte brut sur une ligne, stocké à part du contenu
+// (entry.title) — il n'est donc jamais inclus par le bouton « copier ».
+function normTitle(v){return typeof v==='string'?v.replace(/\s+/g,' ').trim().slice(0,200):'';}
+function cardTitleHtml(entry,terms){
+  const ti=normTitle(entry&&entry.title);
+  if(!ti)return'';
+  const el=document.createElement('div');el.textContent=ti;
+  const re=buildHighlightRegex(terms||[]);
+  if(re)walkMark(el,re);
+  return `<div class="card-title">${el.innerHTML}</div>`;
+}
 // Short plain-text preview of a card's content — used as the link-menu label and breadcrumb text.
 function cardPreviewLabel(entry){
+  if(normTitle(entry&&entry.title))return normTitle(entry.title).slice(0,64);
   const ct=(entry&&entry.content)||'';
   const tmp=document.createElement('div');
   tmp.innerHTML=isRich(ct)?cleanHtml(ct):esc(ct).replace(/\n/g,' ');
@@ -948,7 +964,7 @@ async function init(){
           if(typeof e.updatedBy==='string')o.updatedBy=e.updatedBy;
           if(typeof e.w==='number'&&e.w>0)o.w=e.w;
           if(typeof e.h==='number'&&e.h>0)o.h=e.h;
-          if(typeof e.color==='string'&&e.color)o.color=e.color;
+          if(typeof e.color==='string'&&e.color)o.color=e.color;if(normTitle(e.title))o.title=normTitle(e.title);
           if(typeof e.x==='number')o.x=e.x;
           if(typeof e.y==='number')o.y=e.y;
           return o;
@@ -998,7 +1014,8 @@ function updateCanvasHeight(){
 function getSearchText(entry){
   if(entry._searchText!==undefined)return entry._searchText;
   const ct=entry.content||'';
-  const plain=isRich(ct)?ct.replace(/<[^>]+>/g,' '):ct;
+  let plain=isRich(ct)?ct.replace(/<[^>]+>/g,' '):ct;
+  if(normTitle(entry.title))plain=normTitle(entry.title)+' '+plain;
   Object.defineProperty(entry,'_searchText',{value:foldAccents(plain.toLowerCase()),writable:true,enumerable:false,configurable:true});
   return entry._searchText;
 }
@@ -1074,11 +1091,12 @@ function render(filter=''){
     const card=document.createElement('div');
     const colorClass=entry.color?' color-'+entry.color:'';
     const imgOnly=isImageOnlyCached(entry);
-    card.className='card'+(entry.isPinned?' pinned':'')+colorClass+(imgOnly?' img-only':'');
+    card.className='card'+(entry.isPinned?' pinned':'')+colorClass+(imgOnly?' img-only':'')+(normTitle(entry.title)?' has-title':'');
     // Skip animation in global mode for performance (a lot of cards = a lot of paints)
     if(!isGlobal)card.style.animationDelay=`${n*.025}s`;
     else card.style.animation='none';
     card.dataset.idx=indexInProfile;
+    card.dataset.key=profileId+':'+(entry.id||'');
     if(isExternal)card.dataset.profilePid=profileId;
     // Apply custom size if present
     const hasSize=(typeof entry.w==='number'&&entry.w>0)||(typeof entry.h==='number'&&entry.h>0);
@@ -1098,7 +1116,7 @@ function render(filter=''){
     card.innerHTML=`<div class="card-pin-label">📌 Pinned</div>
     <button class="card-delete-btn" data-r="delete-card" title="${t('delete')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
     <button class="card-reset-size" data-r="reset-size" title="${t('resetSize')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><polyline points="3 3 3 9 9 9"/></svg></button>
-    <div class="card-body rich-content${isRich(ct)?'':' plain-text'}">${processContent(entry,terms)}</div><div class="card-footer"><div class="card-footer-left">${badgeHtml}<span class="card-date">${fmtDate(entry.createdAt)}</span></div><div class="card-actions">
+    ${cardTitleHtml(entry,terms)}<div class="card-body rich-content${isRich(ct)?'':' plain-text'}">${processContent(entry,terms)}</div><div class="card-footer"><div class="card-footer-left">${badgeHtml}<span class="card-date">${fmtDate(entry.createdAt)}</span></div><div class="card-actions">
     <button class="card-btn${entry.isPinned?' pin-on':''}" data-r="pin" title="${entry.isPinned?t('unpin'):t('pin')}"><svg viewBox="0 0 24 24" fill="${entry.isPinned?'currentColor':'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="17" x2="12" y2="22"/><path d="M5 17h14v-1.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V6h1a2 2 0 0 0 0-4H8a2 2 0 0 0 0 4h1v4.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24Z"/></svg></button>
     <button class="card-btn" data-r="copy" title="${t('copy')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button>
     <button class="card-btn" data-r="view" title="${t('view')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8Z"/><circle cx="12" cy="12" r="3"/></svg></button>
@@ -1166,8 +1184,11 @@ function deleteCardAt(profileId,idx){
   if(!$('addModal').classList.contains('off'))return;
   const list=profiles[profileId]&&profiles[profileId].entries;
   if(!Array.isArray(list)||!list[idx])return;
-  openConfirmModal(t('confirmCard')).then(ok=>{
+  const key=profileId+':'+(list[idx].id||'');
+  openConfirmModal(t('confirmCard')).then(async ok=>{
     if(!ok)return;
+    await motionCardOut(key);
+    if(list[idx]&&(profileId+':'+(list[idx].id||''))!==key)return; // la liste a changé entre-temps
     list.splice(idx,1);
     profiles[profileId].entries=list;
     if(profileId===currentPid)entries=list;
@@ -1266,10 +1287,11 @@ function copyCard(entry,card){
     if(!btn)return;
     btn.innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>`;
     btn.classList.add('copied');
+    motionPulse(card);
     setTimeout(()=>{
       btn.innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>`;
       btn.classList.remove('copied');
-    },1500);
+    },900);
   });
 }
 
@@ -1287,6 +1309,7 @@ function copyCard(entry,card){
 // "Réunion équipePoints abordés" en un mot, invisible dans les usages existants de
 // cardPreviewLabel (petit texte de lien) mais très visible ici en gros titre.
 function pdfHeroTitle(entry){
+  if(normTitle(entry&&entry.title))return normTitle(entry.title);
   const ct=(entry&&entry.content)||'';
   const tmp=document.createElement('div');
   tmp.innerHTML=isRich(ct)?cleanHtml(ct):esc(ct).replace(/\n/g,'<br>');
@@ -1710,6 +1733,7 @@ function startCanvasDrag(ev,card,idx){
     committed=true;
     card.style.zIndex='1000';
     card.classList.add('canvas-dragging');
+    motionAnimate(card,[{transform:'none'},{transform:'scale(1.022) rotate(.4deg)'}],{duration:160,easing:'cubic-bezier(.2,.8,.2,1)'});
     document.body.classList.add('dragging-card');
     container.classList.add('dragging-active');
   };
@@ -1742,6 +1766,7 @@ function startCanvasDrag(ev,card,idx){
     container.classList.remove('dragging-active');
     card.classList.remove('canvas-dragging');
     card.style.zIndex='';
+    motionAnimate(card,[{transform:'scale(1.022) rotate(.4deg)',boxShadow:'0 28px 56px rgba(0,0,0,.18)'},{transform:'scale(.995)',offset:.7},{transform:'none',boxShadow:'var(--s-sm)'}],{duration:320,easing:'cubic-bezier(.2,.8,.2,1)'});
     const cr=container.getBoundingClientRect();
     const fx0=Math.max(0,Math.round((pendingX-cr.left-offsetX)/SNAP)*SNAP);
     const fy0=Math.max(0,Math.round((pendingY-cr.top-offsetY)/SNAP)*SNAP);
@@ -1803,15 +1828,16 @@ function syncColorPicker(){
     toggleClass(b,'on',(b.dataset.color||'')===(editColor||''));
   });
 }
-function openCardModal(){remClass($('addModal'),'off');showBackdrop();setTimeout(()=>{$('newEntry').focus();document.dispatchEvent(new Event('selectionchange'));},80);}
+function openCardModal(){remClass($('addModal'),'off');showBackdrop();setTimeout(()=>{(editIdx<0?$('newEntryTitle'):$('newEntry')).focus();document.dispatchEvent(new Event('selectionchange'));},80);}
 function closeCardModal(){addClass($('addModal'),'off');hideBackdrop();resetCardModal();}
-function resetCardModal(){editIdx=-1;editColor='';syncColorPicker();$('addModal-title').textContent='✏️ '+t('newCardTitle');$('saveEntry').textContent=t('save');$('newEntry').innerHTML='';addClass($('deleteEntry'),'off');}
+function resetCardModal(){editIdx=-1;editColor='';syncColorPicker();$('addModal-title').textContent='✏️ '+t('newCardTitle');$('saveEntry').textContent=t('save');$('newEntry').innerHTML='';$('newEntryTitle').value='';addClass($('deleteEntry'),'off');}
 
 function editCard(idx){
   editIdx=idx;const e=entries[idx];
   editColor=e.color||'';syncColorPicker();
   $('addModal-title').textContent='✏️ '+t('editCardTitle');const ed=$('newEntry');
   if(isRich(e.content))ed.innerHTML=cleanHtml(e.content);else ed.textContent=e.content;
+  $('newEntryTitle').value=normTitle(e.title);
   $('saveEntry').textContent=t('modify');remClass($('deleteEntry'),'off');
   openCardModal();
   setTimeout(()=>{ed.focus();const r=document.createRange();r.selectNodeContents(ed);r.collapse(false);const s=window.getSelection();s.removeAllRanges();s.addRange(r);},100);
@@ -1836,7 +1862,7 @@ function applyTr(){
   s('lbl-linkCopy','copy');s('lbl-linkEdit','edit');s('lbl-linkPdf','exportPdf');
   $('search').placeholder=t('searchPh');
   $('profileModal-title').textContent=t('newProfileTitle');$('profileName').placeholder=t('profilePh');$('createProfile').textContent=t('create');$('cancelProfile2').textContent=t('cancel');
-  if(editIdx<0){$('addModal-title').textContent='✏️ '+t('newCardTitle');$('newEntry').dataset.ph=t('edPh');$('saveEntry').textContent=t('save');}
+  if(editIdx<0){$('addModal-title').textContent='✏️ '+t('newCardTitle');$('newEntry').dataset.ph=t('edPh');$('newEntryTitle').placeholder=t('titlePh');$('saveEntry').textContent=t('save');}
   $('deleteEntry').textContent=t('delete');
   $('shareModal-title').textContent=t('shareTitle');$('sendInstr').textContent=t('sendInstr');$('recvInstr').textContent=t('recvInstr');
   const gcb=$('genCodeBtn');if(gcb&&!gcb.disabled)gcb.textContent=t('genCode');
@@ -2049,6 +2075,10 @@ $('search').addEventListener('input',e=>{
 
 // Add card
 $('addBtn').addEventListener('click',()=>{resetCardModal();openCardModal();});
+// Titre : Entrée passe au contenu de la fiche (le titre reste sur une seule ligne).
+$('newEntryTitle').addEventListener('keydown',e=>{
+  if(e.key==='Enter'&&!e.isComposing&&!(e.ctrlKey||e.metaKey)){e.preventDefault();const ed=$('newEntry');ed.focus();const r=document.createRange();r.selectNodeContents(ed);r.collapse(true);const sl=window.getSelection();sl.removeAllRanges();sl.addRange(r);}
+});
 $('editModeBtn').addEventListener('click',toggleEditMode);
 $('viewModeBtn').addEventListener('click',toggleViewMode);
 $('resetAllSizesBtn').addEventListener('click',resetAllCardSizes);
@@ -2056,21 +2086,26 @@ $('cancelEntry').addEventListener('click',closeCardModal);
 $('cancelEntry2').addEventListener('click',closeCardModal);
 $('saveEntry').addEventListener('click',()=>{
   const ed=$('newEntry'),val=cleanHtml(ed.innerHTML).trim(),plain=ed.textContent.replace(/\u00A0/g,' ').trim();
-  if(!plain && !ed.querySelector('img')){alert(t('errEmpty'));return;}
+  const title=normTitle($('newEntryTitle').value);
+  if(!plain && !title && !ed.querySelector('img')){alert(t('errEmpty'));return;}
   if(editIdx>=0){
     entries[editIdx].content=val;
+    if(title)entries[editIdx].title=title;else delete entries[editIdx].title;
     invalidateSearchText(entries[editIdx]);
     if(editColor)entries[editIdx].color=editColor;
     else delete entries[editIdx].color;
   }
   else{
     const o={id:genId(),content:val,isPinned:false,createdAt:Date.now()};
+    if(title)o.title=title;
     if(editColor)o.color=editColor;
     entries.push(o);
     entries.sort((a,b)=>(b.isPinned?1:0)-(a.isPinned?1:0));
   }
   const isNew=editIdx<0;
+  const savedKey=isNew?null:currentPid+':'+(entries[editIdx].id||'');
   profiles[currentPid].entries=entries;persist();render($('search').value);renderSidebar();closeCardModal();
+  if(savedKey)setTimeout(()=>motionPulse(document.querySelector(`#results .card[data-key="${CSS.escape(savedKey)}"]`)),120);
   if(isNew){
     // Scroll to reveal the newly created card (always last in the list)
     setTimeout(()=>{
@@ -2103,7 +2138,7 @@ $('exportBtn').addEventListener('click',async()=>{
     const o={id:e.id,content:e.content,isPinned:e.isPinned||false,createdAt:e.createdAt};
     if(typeof e.w==='number'&&e.w>0)o.w=e.w;
     if(typeof e.h==='number'&&e.h>0)o.h=e.h;
-    if(typeof e.color==='string'&&e.color)o.color=e.color;
+    if(typeof e.color==='string'&&e.color)o.color=e.color;if(normTitle(e.title))o.title=normTitle(e.title);
     if(typeof e.x==='number')o.x=e.x;
     if(typeof e.y==='number')o.y=e.y;
     return o;
@@ -2125,7 +2160,7 @@ $('exportAllBtn').addEventListener('click',async()=>{
       const o={id:e.id,content:e.content,isPinned:e.isPinned||false,createdAt:e.createdAt};
       if(typeof e.w==='number'&&e.w>0)o.w=e.w;
       if(typeof e.h==='number'&&e.h>0)o.h=e.h;
-      if(typeof e.color==='string'&&e.color)o.color=e.color;
+      if(typeof e.color==='string'&&e.color)o.color=e.color;if(normTitle(e.title))o.title=normTitle(e.title);
       if(typeof e.x==='number')o.x=e.x;
       if(typeof e.y==='number')o.y=e.y;
       return o;
@@ -2153,7 +2188,7 @@ $('importFile').addEventListener('change',async e=>{
     const o={id:x.id||genId(),content:cleanContent(x.content),isPinned:x.isPinned||false,createdAt:x.createdAt||now+i};
     if(typeof x.w==='number'&&x.w>0)o.w=x.w;
     if(typeof x.h==='number'&&x.h>0)o.h=x.h;
-    if(typeof x.color==='string'&&x.color)o.color=x.color;
+    if(typeof x.color==='string'&&x.color)o.color=x.color;if(normTitle(x.title))o.title=normTitle(x.title);
     if(typeof x.x==='number')o.x=x.x;
     if(typeof x.y==='number')o.y=x.y;
     return o;
@@ -2888,7 +2923,7 @@ document.addEventListener('keydown',e=>{
           const o={content:e.content||'',isPinned:!!e.isPinned,createdAt:e.createdAt};
           if(typeof e.w==='number'&&e.w>0)o.w=e.w;
           if(typeof e.h==='number'&&e.h>0)o.h=e.h;
-          if(typeof e.color==='string'&&e.color)o.color=e.color;
+          if(typeof e.color==='string'&&e.color)o.color=e.color;if(normTitle(e.title))o.title=normTitle(e.title);
           return o;
         });
         conn.send({type:'query-profile',payload:{name:profiles[currentPid].name,entries:entriesOut}});
@@ -2941,7 +2976,7 @@ document.addEventListener('keydown',e=>{
             const o={id:e.id||genId(),content:cleanContent(e.content),isPinned:!!e.isPinned,createdAt:e.createdAt||now+i};
             if(typeof e.w==='number'&&e.w>0)o.w=e.w;
             if(typeof e.h==='number'&&e.h>0)o.h=e.h;
-            if(typeof e.color==='string'&&e.color)o.color=e.color;
+            if(typeof e.color==='string'&&e.color)o.color=e.color;if(normTitle(e.title))o.title=normTitle(e.title);
             if(typeof e.x==='number')o.x=e.x;
             if(typeof e.y==='number')o.y=e.y;
             return o;
@@ -3090,7 +3125,7 @@ function showLinkPanelCard(){
     addClass($('linkPanelEdit'),'off');addClass($('linkPanelCopy'),'off');addClass($('linkPanelPdf'),'off');
   }else{
     $('linkPanelDate').textContent=fmtDate(f.entry.createdAt);
-    $('linkPanelContent').innerHTML=processContent(f.entry,[]);
+    $('linkPanelContent').innerHTML=cardTitleHtml(f.entry,[])+processContent(f.entry,[]);
     remClass($('linkPanelEdit'),'off');remClass($('linkPanelCopy'),'off');remClass($('linkPanelPdf'),'off');
   }
   $('linkPanel').querySelector('.link-panel-body').scrollTop=0;
@@ -3122,7 +3157,7 @@ function searchTag(tag){
     const top=linkNavStack[linkNavStack.length-1];
     const f=top&&findEntryById(top.pid,top.id);
     if(!f)return;
-    writeCardToClipboard(f.entry,()=>showToast(t('copied')));
+    writeCardToClipboard(f.entry,()=>{showToast(t('copied'));const b=$('linkPanelCopy');b.classList.remove('copied-pop');void b.offsetWidth;b.classList.add('copied-pop');});
   });
   $('linkPanelPdf').addEventListener('click',()=>{
     const top=linkNavStack[linkNavStack.length-1];
@@ -3315,7 +3350,7 @@ function searchTag(tag){
   }
 
   /* ── Fiches : empreinte pour le diff (updatedAt exclu → pas de boucle d'écho) ── */
-  const fp=e=>JSON.stringify([e.content,!!e.isPinned,e.color||'',e.w||0,e.h||0,e.x??null,e.y??null]);
+  const fp=e=>JSON.stringify([e.content,normTitle(e.title),!!e.isPinned,e.color||'',e.w||0,e.h||0,e.x??null,e.y??null]);
   function sanitizeCard(e){
     if(!e||typeof e!=='object'||typeof e.id!=='string')return null;
     const o={id:e.id,content:cleanContent(e.content),isPinned:!!e.isPinned,
@@ -3324,7 +3359,7 @@ function searchTag(tag){
     if(typeof e.updatedBy==='string')o.updatedBy=e.updatedBy;
     if(typeof e.w==='number'&&e.w>0)o.w=e.w;
     if(typeof e.h==='number'&&e.h>0)o.h=e.h;
-    if(typeof e.color==='string'&&e.color)o.color=e.color;
+    if(typeof e.color==='string'&&e.color)o.color=e.color;if(normTitle(e.title))o.title=normTitle(e.title);
     if(typeof e.x==='number')o.x=e.x;
     if(typeof e.y==='number')o.y=e.y;
     return o;
@@ -3915,3 +3950,137 @@ init().catch(console.error);
 if('serviceWorker' in navigator&&location.protocol.startsWith('http')){
   window.addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js').catch(()=>{});});
 }
+
+/* ════════════════════════════════════════════════════════
+   MOTION — animations discrètes pour une interface fluide.
+   Tout passe par l'API Web Animations : rien n'est bloqué par les
+   « transition:none » du mode édition, et tout est coupé si l'utilisateur
+   a demandé moins d'animations dans son système (prefers-reduced-motion).
+════════════════════════════════════════════════════════ */
+const _motionMQ=window.matchMedia?matchMedia('(prefers-reduced-motion: reduce)'):null;
+function motionReduced(){return !!(_motionMQ&&_motionMQ.matches);}
+const MOTION_EASE='cubic-bezier(.2,.8,.2,1)';
+function motionAnimate(el,frames,opts){
+  if(!el||!el.animate||motionReduced())return null;
+  try{return el.animate(frames,opts);}catch(_){return null;}
+}
+// Halo bref autour d'une fiche (copie, enregistrement)
+function motionPulse(card){
+  if(!card)return;
+  motionAnimate(card,[
+    {boxShadow:'0 0 0 0 rgba(37,99,235,.0)'},
+    {boxShadow:'0 0 0 4px rgba(37,99,235,.22)',offset:.35},
+    {boxShadow:'0 0 0 10px rgba(37,99,235,0)'}
+  ],{duration:650,easing:'ease-out'});
+}
+// Sortie d'une fiche avant sa suppression
+function motionCardOut(key){
+  const el=document.querySelector(`#results .card[data-key="${CSS.escape(key)}"]`);
+  const a=motionAnimate(el,[
+    {opacity:1,transform:'none'},
+    {opacity:0,transform:'scale(.94) translateY(4px)',filter:'blur(1px)'}
+  ],{duration:200,easing:'cubic-bezier(.4,0,1,1)',fill:'forwards'});
+  // Jamais plus de ~240 ms d'attente, même si l'onglet est en arrière-plan (animations suspendues)
+  return a?Promise.race([a.finished.catch(()=>{}),new Promise(r=>setTimeout(r,240))]):Promise.resolve();
+}
+
+/* ── FLIP : à chaque re-rendu (épingler, enregistrer, rechercher, supprimer…)
+      les fiches qui restent glissent vers leur nouvelle place au lieu de
+      réapparaître toutes ; seules les nouvelles fiches jouent l'entrée. ── */
+(function(){
+  const _render=render;
+  render=function(){
+    const res=$('results');
+    const before=new Map();
+    const cards=res?res.querySelectorAll(':scope > .card[data-key]'):[];
+    const doFlip=!motionReduced()&&cards.length>0&&cards.length<=200;
+    if(doFlip)cards.forEach(c=>before.set(c.dataset.key,c.getBoundingClientRect()));
+    const out=_render.apply(this,arguments);
+    if(!doFlip||!res)return out;
+    const after=res.querySelectorAll(':scope > .card[data-key]');
+    if(after.length>200)return out;
+    let fresh=0;
+    after.forEach(c=>{
+      const r0=before.get(c.dataset.key);
+      if(!r0){c.style.animationDelay=(Math.min(fresh++,8)*.03)+'s';return;}
+      c.style.animation='none'; // fiche déjà visible : pas de ré-entrée
+      const r1=c.getBoundingClientRect();
+      const dx=r0.left-r1.left,dy=r0.top-r1.top;
+      if(Math.abs(dx)<1&&Math.abs(dy)<1)return;
+      c.animate([{transform:`translate(${dx}px,${dy}px)`},{transform:'none'}],{duration:380,easing:MOTION_EASE});
+    });
+    return out;
+  };
+})();
+
+/* ── Changement de profil : le titre glisse doucement ── */
+(function(){
+  const _switch=switchProfile;
+  switchProfile=function(pid){
+    const changed=pid!==currentPid;
+    const r=_switch.apply(this,arguments);
+    if(changed){
+      motionAnimate($('content-title'),[{opacity:0,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:320,easing:MOTION_EASE});
+      motionAnimate($('content-count'),[{opacity:0},{opacity:1}],{duration:320,delay:60,easing:'ease-out',fill:'backwards'});
+      const row=document.querySelector('.p-row.active');
+      motionAnimate(row,[{transform:'scale(.97)'},{transform:'none'}],{duration:260,easing:'cubic-bezier(.34,1.56,.64,1)'});
+    }
+    return r;
+  };
+})();
+
+/* ── Consulter une fiche : le panneau s'ouvre depuis la fiche cliquée ── */
+let _motionLastPtr=null;
+document.addEventListener('pointerdown',e=>{_motionLastPtr={x:e.clientX,y:e.clientY,t:Date.now()};},true);
+(function(){
+  const _open=openLinkPanel;
+  openLinkPanel=function(){
+    const panel=$('linkPanel');
+    const wasOpen=panel.classList.contains('open');
+    const r=_open.apply(this,arguments);
+    if(!wasOpen){
+      const p=_motionLastPtr;
+      if(p&&Date.now()-p.t<1500){
+        const w=panel.offsetWidth,h=panel.offsetHeight;
+        const left=(innerWidth-w)/2,top=(innerHeight-h)/2;
+        panel.style.transformOrigin=`${Math.round(p.x-left)}px ${Math.round(p.y-top)}px`;
+      }else panel.style.transformOrigin='';
+    }else{
+      // navigation entre fiches liées : fondu du contenu
+      motionAnimate($('linkPanelContent'),[{opacity:0,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:260,easing:MOTION_EASE});
+    }
+    return r;
+  };
+})();
+
+/* ── Fermeture des fenêtres : un « fantôme » de la fenêtre s'efface
+      en douceur pendant que la vraie est déjà fermée et réinitialisée
+      (aucun délai ajouté à la logique existante). ── */
+(function(){
+  function ghostOf(el,cls){
+    if(motionReduced()||el.classList.contains('off'))return;
+    const g=el.cloneNode(true);
+    // conserver valeurs des champs et position de défilement
+    const src=el.querySelectorAll('input,textarea,*'),dst=g.querySelectorAll('input,textarea,*');
+    for(let i=0;i<src.length&&i<dst.length;i++){
+      const a=src[i],b=dst[i];
+      if((a.tagName==='INPUT'||a.tagName==='TEXTAREA')&&a.type!=='file')b.value=a.value;
+    }
+    g.removeAttribute('id');g.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));
+    g.setAttribute('aria-hidden','true');g.inert=true;
+    g.classList.add(cls);
+    document.body.appendChild(g);
+    for(let i=0;i<src.length&&i<dst.length;i++){if(src[i].scrollTop)dst[i].scrollTop=src[i].scrollTop;}
+    const kill=()=>g.remove();
+    g.addEventListener('animationend',kill,{once:true});
+    setTimeout(kill,400);
+  }
+  function hook(el,cls){
+    if(!el)return;
+    const proto=DOMTokenList.prototype,list=el.classList;
+    list.add=function(...c){if(c.includes('off'))ghostOf(el,cls);return proto.add.apply(this,c);};
+    list.toggle=function(c,force){if(c==='off'&&force!==false&&!this.contains('off'))ghostOf(el,cls);return proto.toggle.apply(this,arguments);};
+  }
+  document.querySelectorAll('.modal').forEach(m=>hook(m,'modal-ghost'));
+  hook($('backdrop'),'backdrop-ghost');
+})();
