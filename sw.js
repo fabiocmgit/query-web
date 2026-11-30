@@ -1,4 +1,4 @@
-const CACHE = 'query-v25';
+const CACHE = 'query-v26';
 const STATIC = [
   '/import.html', '/query.css', '/query.js',
   '/manifest.json', '/purify.min.js', '/peerjs.min.js', '/qrcode.min.js',
