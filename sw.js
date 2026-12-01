@@ -1,6 +1,6 @@
-const CACHE = 'query-v26';
+const CACHE = 'query-v29';
 const STATIC = [
-  '/import.html', '/query.css', '/query.js',
+  '/import.html', '/query.css', '/query.js', '/gdrive-sync.js', '/privacy.html',
   '/manifest.json', '/purify.min.js', '/peerjs.min.js', '/qrcode.min.js',
   '/icons/icon16.png', '/icons/icon32.png', '/icons/icon48.png',
   '/icons/icon128.png', '/icons/icon192.png', '/icons/icon512.png',
@@ -71,6 +71,8 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.protocol !== 'http:' && url.protocol !== 'https:') return;
+  // Google (connexion + API Drive) : jamais de cache, sinon la synchro lirait des données périmées.
+  if (/(^|\.)googleapis\.com$/.test(url.hostname) || url.hostname === 'accounts.google.com') return;
 
   if (req.mode === 'navigate' || req.destination === 'document') {
     e.respondWith(pageStrategy(req, true));

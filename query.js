@@ -367,12 +367,13 @@ $('confirmModalClose').addEventListener('click',()=>closeConfirmModal(false));
 ════════════════════════════════════════════════════════ */
 function applyTheme(m){
   document.body.classList.remove('dark','custom');
-  ['btn-light','btn-dark','btn-custom'].forEach(id=>remClass($(id),'on'));
-  $('colorDot').style.background=customColor;
+  // Pastille de couleur personnalisée retirée de l'interface : éléments optionnels.
+  ['btn-light','btn-dark','btn-custom'].forEach(id=>{const el=$(id);if(el)remClass(el,'on');});
+  if($('colorDot'))$('colorDot').style.background=customColor;
   if(m==='light'){addClass($('btn-light'),'on');$('logo-light').classList.add('on');$('logo-dark').classList.remove('on');}
   else if(m==='dark'){addClass(document.body,'dark');addClass($('btn-dark'),'on');$('logo-light').classList.remove('on');$('logo-dark').classList.add('on');}
   else if(m==='custom'){
-    addClass(document.body,'custom');addClass($('btn-custom'),'on');$('logo-light').classList.remove('on');$('logo-dark').classList.add('on');
+    addClass(document.body,'custom');if($('btn-custom'))addClass($('btn-custom'),'on');$('logo-light').classList.remove('on');$('logo-dark').classList.add('on');
     const h=customColor.replace('#',''),r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);
     const lum=.299*r+.587*g+.114*b;
     const bg=lum>100?`rgb(${Math.max(r-70,0)},${Math.max(g-70,0)},${Math.max(b-70,0)})`:`rgb(${Math.min(r+60,255)},${Math.min(g+60,255)},${Math.min(b+60,255)})`;
@@ -951,7 +952,7 @@ async function init(){
   $('logo-light').classList.remove('on');$('logo-dark').classList.remove('on');
   if(d){
     lang=d.language||'en';themeMode=d.themeMode||'light';customColor=d.customColor||'#2563eb';tourSeen=!!(d.tourSeen||d.tutorialAdded);
-    $('colorPicker').value=customColor;applyTheme(themeMode);applyTr();$('langSelect').value=lang;
+    if($('colorPicker'))$('colorPicker').value=customColor;applyTheme(themeMode);applyTr();$('langSelect').value=lang;
     if(d.profiles){
       profiles=d.profiles;
       Object.keys(profiles).forEach(pid=>{
@@ -2022,8 +2023,8 @@ function updateStats(){
 // Theme
 $('btn-light').addEventListener('click',()=>setTheme('light'));
 $('btn-dark').addEventListener('click',()=>setTheme('dark'));
-$('colorPicker').addEventListener('input',e=>{customColor=e.target.value;themeMode='custom';applyTheme('custom');persist();});
-$('btn-custom').addEventListener('click',()=>$('colorPicker').click());
+if($('colorPicker'))$('colorPicker').addEventListener('input',e=>{customColor=e.target.value;themeMode='custom';applyTheme('custom');persist();});
+if($('btn-custom'))$('btn-custom').addEventListener('click',()=>$('colorPicker').click());
 
 // Mobile sidebar
 const openMobile=()=>{$('sidebar').classList.add('open');$('sbVeil').classList.add('on');};

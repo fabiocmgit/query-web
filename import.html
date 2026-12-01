@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <!-- Sécurité : bloque plugins, iframes, détournement de <base> et envoi de formulaires vers l'extérieur. -->
-<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'; script-src 'self' 'unsafe-inline' https://cloud.umami.is">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; frame-src https://accounts.google.com; script-src 'self' 'unsafe-inline' https://cloud.umami.is https://accounts.google.com">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Query — Knowledge Base</title>
 <link rel="canonical" href="https://queryapp.fr/import.html">
@@ -46,6 +46,7 @@
     </button>
   </div>
   <div id="profileList"></div>
+  <div id="gdBox" class="gd-box"></div>
 
   <div class="sb-divider"></div>
   <div class="sb-bottom">
@@ -58,10 +59,6 @@
         <button class="tdot" id="btn-dark" title="Dark">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
-        <div class="tdot cp-wrap" id="btn-custom" title="Custom color">
-          <div class="cdot" id="colorDot" style="background:#2563eb"></div>
-          <input type="color" id="colorPicker" class="cp-input" value="#2563eb">
-        </div>
       </div>
     </div>
     <button class="sb-btn" id="exportBtn">
@@ -524,5 +521,6 @@
 <script src="peerjs.min.js"></script>
 <script src="qrcode.min.js"></script>
 <script src="query.js"></script>
+<script src="gdrive-sync.js"></script>
 </body>
 </html>
